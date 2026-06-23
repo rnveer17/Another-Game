@@ -1,0 +1,23 @@
+[package]
+name = "another_game"
+version = "0.1.0"
+edition = "2018"
+description = """Another Game solution with parity check and bitwise OR."""
+authors = [ "Ranveer <ranveermaan1702@gmail.com>" ]
+default-run = "another_game"
+
+[dependencies]
+
+
+[dev-dependencies]
+assert_cmd = "2.2.0"
+
+[build-dependencies]
+reqwest = { version = "0.11", features = ["blocking", "cookies"] }
+scraper = "0.13"
+zip = "0.6"
+dotenvy = "0.15"
+
+[[bin]]
+name = "bench"
+path = "src/bin/bench.rs"
