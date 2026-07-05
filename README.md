@@ -50,11 +50,11 @@ The benchmark runs both algorithms on **all CSES test cases**. It reads each `.i
 cargo run --release --bin bench
 ```
 
-**Results (n=198135):**
+**Results (n=200,000):**
 
 | n | Parity (ms) | Bitwise (ms) | Diff (ms) |
 |---|------------|--------------|-----------|
-| 198135 | 0.00 | 0.25 | -0.24 |
+| 200000 | 0.00 | 0.15 | -0.15 |
 
 The parity check is faster in all cases. The bitwise version has slightly more overhead because it always scans the entire list and uses a fold operation.
 
